@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello Everyone!
+Myself Dhanush Shetty 
+# BUILDING LEGAL-TECHAI
 
-<!--
-**DhanushShetty18/DhanushShetty18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Active Focus
+- **Legal-TechAI:** Engineering a microservices-based pipeline to mathematically parse, and detect physical/structural contradictions across multi legal-document payloads (FIRs, charge sheets, testimonies).
+- **First-Principles Deep Tech:** Eliminating LLM hallucinations in high-stakes environments using Graph Theory (DAG cycle checking) and localized Applied NLP models.
 
-Here are some ideas to get you started:
+## 🛠️ Technical Stack & Frameworks of Legal-TechAI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C++, Python, Java
+- **Backend Architecture:** FastAPI, Spring Boot, Microservices, Docker, REST APIs
+- **Frontend Core:** Next.js, React, TailwindCSS, State Machine Management
+- **Data & AI Layer:** Vertex AI (Gemini Enterprise), PostgreSQL, MySQL, LayoutLM, RAG Pipelines
+- **Environments:** WSL / Ubuntu Linux
+
+## 📊 Performance Metrics & Benchmarks
+- Active Competitor on **Kaggle** (Applied NLP & Document AI focus).
+- Long-term Algorithmic Athlete on Codeforces
+- Formally developed solutions for 758-dimensional polytope parsing (`Matrix Market` to `HPolytope` importers) for open-source mathematical libraries in GSOC.
+
+## 📬 Enterprise Routing & Contact
+- **Correspondence:** - 1.dhanush@legaltechai.in
+                        2.legaltechai.dhanush@gmail.com
